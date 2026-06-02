@@ -1,5 +1,5 @@
 {
-  "name": "@mcp-test/shared",
+  "name": "@ai-engineer-test/shared",
   "version": "1.0.0",
   "type": "module",
   "main": "./dist/index.js",

@@ -2,7 +2,7 @@ import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { dirname, resolve } from 'node:path';
-import type { MCPCapability } from '@mcp-test/shared';
+import type { MCPCapability } from '@ai-engineer-test/shared';
 
 export class MCPTestClient {
   private client: Client;
@@ -10,7 +10,7 @@ export class MCPTestClient {
 
   constructor(private serverCommand: string = 'node', private serverArgs: string[] = []) {
     this.client = new Client(
-      { name: 'mcp-test-client', version: '1.0.0' },
+      { name: 'ai-engineer-test-client', version: '1.0.0' },
       { capabilities: {} }
     );
   }

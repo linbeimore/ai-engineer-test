@@ -7,7 +7,7 @@ import {
 
 const server = new Server(
   {
-    name: 'mcp-test-server',
+    name: 'ai-engineer-test-server',
     version: '1.0.0',
   },
   {

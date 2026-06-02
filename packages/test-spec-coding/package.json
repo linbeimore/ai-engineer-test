@@ -1,0 +1,22 @@
+{
+  "name": "@ai-engineer-test/test-spec-coding",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "clean": "rimraf dist",
+    "test": "node --test dist/specs/*.spec.js"
+  },
+  "dependencies": {
+    "@ai-engineer-test/shared": "workspace:*",
+    "@ai-engineer-test/mcp-client": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^20.11.0",
+    "rimraf": "^5.0.5"
+  }
+}

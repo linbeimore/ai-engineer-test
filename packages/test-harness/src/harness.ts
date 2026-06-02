@@ -1,5 +1,5 @@
-import type { TestResult, HarnessConfig } from '@mcp-test/shared';
-import { formatDuration } from '@mcp-test/shared';
+import type { TestResult, HarnessConfig } from '@ai-engineer-test/shared';
+import { formatDuration } from '@ai-engineer-test/shared';
 
 export type TestFn = () => Promise<void>;
 

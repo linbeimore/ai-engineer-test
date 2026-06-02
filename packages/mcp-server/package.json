@@ -1,5 +1,5 @@
 {
-  "name": "@mcp-test/mcp-server",
+  "name": "@ai-engineer-test/mcp-server",
   "version": "1.0.0",
   "type": "module",
   "main": "./dist/index.js",
@@ -10,7 +10,7 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
-    "@mcp-test/shared": "workspace:*",
+    "@ai-engineer-test/shared": "workspace:*",
     "@modelcontextprotocol/sdk": "^1.0.0"
   },
   "devDependencies": {

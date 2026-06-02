@@ -17,7 +17,7 @@ importers:
 
   packages/mcp-client:
     dependencies:
-      '@mcp-test/shared':
+      '@ai-engineer-test/shared':
         specifier: workspace:*
         version: link:../shared
       '@modelcontextprotocol/sdk':
@@ -36,7 +36,7 @@ importers:
 
   packages/mcp-server:
     dependencies:
-      '@mcp-test/shared':
+      '@ai-engineer-test/shared':
         specifier: workspace:*
         version: link:../shared
       '@modelcontextprotocol/sdk':
@@ -64,10 +64,29 @@ importers:
 
   packages/test-harness:
     dependencies:
-      '@mcp-test/mcp-client':
+      '@ai-engineer-test/mcp-client':
         specifier: workspace:*
         version: link:../mcp-client
-      '@mcp-test/shared':
+      '@ai-engineer-test/shared':
+        specifier: workspace:*
+        version: link:../shared
+    devDependencies:
+      '@types/node':
+        specifier: ^20.11.0
+        version: 20.19.41
+      rimraf:
+        specifier: ^5.0.5
+        version: 5.0.10
+      typescript:
+        specifier: ^5.3.3
+        version: 5.9.3
+
+  packages/test-spec-coding:
+    dependencies:
+      '@ai-engineer-test/mcp-client':
+        specifier: workspace:*
+        version: link:../mcp-client
+      '@ai-engineer-test/shared':
         specifier: workspace:*
         version: link:../shared
     devDependencies:

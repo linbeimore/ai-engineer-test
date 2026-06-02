@@ -1,5 +1,5 @@
 {
-  "name": "@mcp-test/test-harness",
+  "name": "@ai-engineer-test/test-harness",
   "version": "1.0.0",
   "type": "module",
   "main": "./dist/index.js",
@@ -11,8 +11,8 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
-    "@mcp-test/shared": "workspace:*",
-    "@mcp-test/mcp-client": "workspace:*"
+    "@ai-engineer-test/shared": "workspace:*",
+    "@ai-engineer-test/mcp-client": "workspace:*"
   },
   "devDependencies": {
     "typescript": "^5.3.3",
